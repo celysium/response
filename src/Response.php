@@ -185,7 +185,7 @@ class Response
             $type,
             $message ?? __('response.info'),
             $statusCode,
-            array_merge($additional, ['meta' => $meta])
+            array_merge_recursive($additional, ['meta' => $meta])
         );
     }
 
